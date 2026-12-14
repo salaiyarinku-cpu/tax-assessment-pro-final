@@ -1,0 +1,10 @@
+
+## Deploy to Vercel
+
+1. Push this repository to GitHub.
+2. Import the repo in Vercel.
+3. Framework preset: **Vite** (auto-detected). Build command `npm run build`, output `dist`.
+
+## Disclaimer
+
+Deadlines and drafts are indicative and derived from the Income-tax Act, 1961 / Income-tax Act, 2025 and Finance Act provisions. Exceptions (s.153(3), s.144B, court stays, s.148A approvals) must be verified by the CA before finalisation. Mandatory CA verification is required before filing.
